@@ -10,7 +10,7 @@ public class returnInTryBlock {
             System.out.println("I am in catch block");
         }
         return 20; // return statement at the end of a method.
-     //  System.out.println("Statement after return");
+       //System.out.println("Statement after return");
 
        /* Unreachable code.This is because any statement after
           return statement will result in compile-time error stating “Unreachable code”.*/

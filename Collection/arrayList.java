@@ -10,7 +10,7 @@ public class arrayList {
         list.add(7);
         list.add(3);
 
-        list.sort(null);
+        list.sort((i,j)->i-j);
         System.out.println(list);
     }
 }

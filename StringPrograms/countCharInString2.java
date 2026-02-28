@@ -7,9 +7,9 @@ import java.io.InputStreamReader;
 public class countCharInString2 {
     public static void main(String[] args)throws IOException {
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
-        System.out.println(" enter the string : ");
+        System.out.println(" enter the string :");
         String str = br.readLine();
-        int count=1;
+        int count=0;
         for(int i=0;i<=str.length()-1;i++) {
             if (str.charAt(i) != ' ')
                 count++;

@@ -1,73 +1,94 @@
 package ClassCode;
 
+import java.io.FileNotFoundException;
+import java.util.HashSet;
+import java.util.Set;
+
 public class BasicCode1 {
     public static void main(String[] args) {
-        for(char ch ='a';ch<='z';ch++){
-            System.out.println(ch +" ");
-        }
-        int sum=0,oddsum=0;
-        int n=10;
-        for (int i=0;i<=n;i++){
-            if(i%2==0){
-                sum=sum+i;
-            }else {
-                oddsum=oddsum+i;
-            }
-        }
-        System.out.println("oddsum is : "+oddsum);
-        System.out.println("evensum is : "+sum);
+//        Set<Integer> s=new HashSet<>();
+//
+//        for(char ch ='a';ch<='z';ch++){
+//            System.out.println(ch +" ");
+//        }
+//        int sum=0,oddsum=0;
+//        int n=10;
+//        for (int i=0;i<=n;i++){
+//            if(i%2==0){
+//                sum=sum+i;
+//            }else {
+//                oddsum=oddsum+i;
+//            }
+//        }
+//        System.out.println("oddsum is : "+oddsum);
+//        System.out.println("evensum is : "+sum);
+//
+//      Write a program to print the ASCII values
 
-//        Write a program to print the ASCII values
-        System.out.println("Write a program to print the ASCII values : ");
-        for (char ch ='a';ch<='z';ch++){
-            System.out.println(ch +" "+(int)ch);
-        }
-        System.out.println("Write a program to find the factorial value of any number : ");
-        int facto=1;
-        int m=5;
-        for (int i=1;i<=m;i++){
-            facto=facto*i;
-        }
-        System.out.println("factorial of given no is : " +facto);
 
-        System.out.println("Write a program to find the value of one number raised to the power of another : ");
-        int a=2;
-        int p=4;
-        int result=1;
-        for(int i=1;i<=p;i++){
-            result=result*a;
-        }
-        System.out.println("Answer is : " +result);
-        System.out.println("write a program to reverse the given Digits : ");
-        int rev=0,rem,s=6538;
-        while (s!=0){
-            rem=s%10;
-            rev=rev*10+rem;
-            s=s/10;
-        }
-        System.out.println("reverse no is : "+rev);
-        System.out.println("write a program to Check Whether a Given Number is Prime or Not : ");
-        int r=38,count=0;
-        for(int i=1;i<=r;i++){
-            if(r%i==0){
-                count++;
-            }
-        }
-        if(count==2){
-            System.out.println("Prime no . ");
-        }else {
-            System.out.println("Not prime . ");
-        }
+//
+//        try{
+//            System.out.println("hi");
+//        }
+//        catch (FileNotFoundException e){
+//            System.out.println(e);
+//        }
 
-        System.out.println("Write a program to calculate HCF of Two given number : ");
-        int x=24,y=36,hcf=1;
-        int min =(x<y)?x:y;
-        for (int i=1;i<=min;i++){
-            if(x%i==0 && y%i==0){
-                hcf=i;
-            }
-        }
-        System.out.println("HCF of two no are : "+hcf);
+
+
+
+
+
+//        System.out.println("Write a program to print the ASCII values : ");
+//        for (char ch ='a';ch<='z';ch++){
+//            System.out.println(ch +" "+(int)ch);
+//        }
+//        System.out.println("Write a program to find the factorial value of any number : ");
+//        int facto=1;
+//        int m=5;
+//        for (int i=1;i<=m;i++){
+//            facto=facto*i;
+//        }
+//        System.out.println("factorial of given no is : " +facto);
+//
+//        System.out.println("Write a program to find the value of one number raised to the power of another : ");
+//        int a=2;
+//        int p=4;
+//        int result=1;
+//        for(int i=1;i<=p;i++){
+//            result=result*a;
+//        }
+//        System.out.println("Answer is : " +result);
+//        System.out.println("write a program to reverse the given Digits : ");
+//        int rev=0,rem,s=6538;
+//        while (s!=0){
+//            rem=s%10;
+//            rev=rev*10+rem;
+//            s=s/10;
+//        }
+//        System.out.println("reverse no is : "+rev);
+//        System.out.println("write a program to Check Whether a Given Number is Prime or Not : ");
+//        int r=38,count=0;
+//        for(int i=1;i<=r;i++){
+//            if(r%i==0){
+//                count++;
+//            }
+//        }
+//        if(count==2){
+//            System.out.println("Prime no . ");
+//        }else {
+//            System.out.println("Not prime . ");
+//        }
+//
+//        System.out.println("Write a program to calculate HCF of Two given number : ");
+//        int x=24,y=36,hcf=1;
+//        int min =(x<y)?x:y;
+//        for (int i=1;i<=min;i++){
+//            if(x%i==0 && y%i==0){
+//                hcf=i;
+//            }
+//        }
+//        System.out.println("HCF of two no are : "+hcf);
     }
 }
 

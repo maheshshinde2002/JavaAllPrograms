@@ -15,7 +15,7 @@ class Thread1 extends Thread{
 
     @Override
     public void run() {
-      t.display(5);
+      t.display(2);
     }
 }
 class Thread2 extends Thread{
@@ -26,7 +26,7 @@ class Thread2 extends Thread{
 
     @Override
     public void run() {
-        t.display(6);
+        t.display(10);
     }
 }
 public class Synchronization {

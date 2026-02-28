@@ -27,7 +27,7 @@ public class UnreachableCatch {
                 }
                 catch(ArrayIndexOutOfBoundsException aie) // Match found.
                 {
-                    System.out.println("Exception is thrown ");
+                    System.out.println("Exception is thrown1 ");
                     System.out.println(aie.toString());
                 }
                 System.out.println("I am out of outer catch block");

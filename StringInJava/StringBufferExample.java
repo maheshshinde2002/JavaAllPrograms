@@ -26,27 +26,27 @@ public class StringBufferExample {
         System.out.println("Default initial capacity =  " +capacity); // Capacity = 16
 
 // Adding 16 characters in the existing string buffer object.
-        sb.append("abcdefghijklmnop");
+        sb1.append("abcdefghijklmnop");
 
         System.out.println("After adding 16 characters:");
-        System.out.println("Length =  " +sb.length()); // now length is 16.
-        System.out.println("Capacity =  " +sb.capacity()); // still capacity is 16.
+        System.out.println("Length =  " +sb1.length()); // now length is 16.
+        System.out.println("Capacity =  " +sb1.capacity()); // still capacity is 16.
 
 // Now add the 17th character in the existing string buffer object.
-        sb.append("q");
+        sb1.append("q");
 
         System.out.println("After adding 17th character:");
-        System.out.println("Length =  " +sb.length()); // length is 17
-        System.out.println("Capacity =  " +sb.capacity()); // capacity is 34
+        System.out.println("Length =  " +sb1.length()); // length is 17
+        System.out.println("Capacity =  " +sb1.capacity()); // capacity is 34
 
 // Add 17 characters to the existing object.
-        sb.append("abcdefghijklmnopq"); // 17 characters. So, total = 34 characters.
+        sb1.append("abcdefghijklmnopq"); // 17 characters. So, total = 34 characters.
 
 // Adding 35th character.
-        sb.append("r");
+        sb1.append("r");
 
         System.out.println("After adding 35th character:");
-        System.out.println("Length =  " +sb.length()); // length is 35
-        System.out.println("Capacity =  " +sb.capacity()); // Capacity is 70
+        System.out.println("Length =  " +sb1.length()); // length is 35
+        System.out.println("Capacity =  " +sb1.capacity()); // Capacity is 70
     }
 }
